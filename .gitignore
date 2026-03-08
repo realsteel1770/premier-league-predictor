@@ -1,8 +1,5 @@
-node_modules
-dist
-server/public
-.env*.local
 .env
-_pycache_/
-
-
+__pycache__/
+*.pyc
+.DS_Store
+*.log
